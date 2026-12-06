@@ -1,0 +1,345 @@
+{
+  "QPU": false,
+  "clay_proof": 0,
+  "part_a_jordan588": {
+    "girth6_pairs_tested": 672,
+    "connected_k_ge_24": 129,
+    "k_hist": {
+      "24": 111,
+      "30": 18
+    },
+    "redteam_champions": [
+      {
+        "label": "Jordan588_k30_#1",
+        "n": 588,
+        "k": 30,
+        "H_aut": 98,
+        "corank_LA": 49,
+        "corank_RB": 36,
+        "trials_per_attack": 100000,
+        "data_ub": [
+          24,
+          24
+        ],
+        "hook_wt3_ub": [
+          58,
+          53
+        ],
+        "hook_wt2_ub": [
+          33,
+          35
+        ],
+        "hook_full_ub": [
+          54,
+          40
+        ],
+        "d_circ_ub": 24,
+        "kd_circ2_over_n_ub": 29.3878,
+        "ao": [
+          0,
+          149,
+          92,
+          236
+        ],
+        "bx": [
+          0,
+          14,
+          1
+        ],
+        "bz": [
+          14,
+          1,
+          0
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 6762,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 6762,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 131.61
+      },
+      {
+        "label": "Jordan588_k30_#2",
+        "n": 588,
+        "k": 30,
+        "H_aut": 98,
+        "corank_LA": 49,
+        "corank_RB": 36,
+        "trials_per_attack": 100000,
+        "data_ub": [
+          24,
+          24
+        ],
+        "hook_wt3_ub": [
+          65,
+          47
+        ],
+        "hook_wt2_ub": [
+          31,
+          34
+        ],
+        "hook_full_ub": [
+          40,
+          50
+        ],
+        "d_circ_ub": 24,
+        "kd_circ2_over_n_ub": 29.3878,
+        "ao": [
+          0,
+          244,
+          64,
+          104
+        ],
+        "bx": [
+          1,
+          14,
+          0
+        ],
+        "bz": [
+          1,
+          14,
+          0
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 6762,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 6762,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 131.59
+      },
+      {
+        "label": "Jordan588_k24_#1",
+        "n": 588,
+        "k": 24,
+        "H_aut": 98,
+        "corank_LA": 53,
+        "corank_RB": 36,
+        "trials_per_attack": 100000,
+        "data_ub": [
+          21,
+          24
+        ],
+        "hook_wt3_ub": [
+          68,
+          72
+        ],
+        "hook_wt2_ub": [
+          28,
+          27
+        ],
+        "hook_full_ub": [
+          55,
+          38
+        ],
+        "d_circ_ub": 21,
+        "kd_circ2_over_n_ub": 18.0,
+        "ao": [
+          64,
+          100,
+          0,
+          218
+        ],
+        "bx": [
+          14,
+          1,
+          0
+        ],
+        "bz": [
+          0,
+          14,
+          1
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 6762,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 6762,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 131.81
+      }
+    ]
+  },
+  "part_b_jordan876": {
+    "connected_k_ge_24": 4,
+    "k_hist": {
+      "36": 4
+    },
+    "top6_3k": [
+      {
+        "k": 36,
+        "dz": 42,
+        "dx": 64,
+        "dmin": 42,
+        "eff_3k": 72.4932,
+        "sa": [
+          0,
+          8,
+          181,
+          295
+        ],
+        "sb": [
+          0,
+          2,
+          18
+        ],
+        "base_sa": [
+          0,
+          4,
+          127,
+          184
+        ]
+      },
+      {
+        "k": 36,
+        "dz": 111,
+        "dx": 40,
+        "dmin": 40,
+        "eff_3k": 65.7534,
+        "sa": [
+          0,
+          12,
+          263,
+          437
+        ],
+        "sb": [
+          0,
+          2,
+          18
+        ],
+        "base_sa": [
+          0,
+          6,
+          95,
+          182
+        ]
+      },
+      {
+        "k": 36,
+        "dz": 36,
+        "dx": 40,
+        "dmin": 36,
+        "eff_3k": 53.2603,
+        "sa": [
+          0,
+          8,
+          254,
+          295
+        ],
+        "sb": [
+          0,
+          2,
+          18
+        ],
+        "base_sa": [
+          0,
+          4,
+          127,
+          184
+        ]
+      },
+      {
+        "k": 36,
+        "dz": 34,
+        "dx": 48,
+        "dmin": 34,
+        "eff_3k": 47.5068,
+        "sa": [
+          0,
+          8,
+          181,
+          368
+        ],
+        "sb": [
+          0,
+          2,
+          18
+        ],
+        "base_sa": [
+          0,
+          4,
+          127,
+          184
+        ]
+      }
+    ],
+    "redteam_champions": [
+      {
+        "label": "Jordan876_k36_#1",
+        "n": 876,
+        "k": 36,
+        "H_aut": 146,
+        "corank_LA": 20,
+        "corank_RB": 54,
+        "trials_per_attack": 50000,
+        "data_ub": [
+          28,
+          40
+        ],
+        "hook_wt3_ub": [
+          122,
+          125
+        ],
+        "hook_wt2_ub": [
+          36,
+          33
+        ],
+        "hook_full_ub": [
+          72,
+          127
+        ],
+        "d_circ_ub": 28,
+        "kd_circ2_over_n_ub": 32.2192,
+        "ao": [
+          0,
+          181,
+          8,
+          295
+        ],
+        "bx": [
+          18,
+          0,
+          2
+        ],
+        "bz": [
+          0,
+          2,
+          18
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 10074,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 10074,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 213.75
+      }
+    ]
+  },
+  "total_wall_s": 612.43
+}

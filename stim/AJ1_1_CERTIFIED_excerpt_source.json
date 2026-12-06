@@ -1,0 +1,1966 @@
+{
+  "QPU": false,
+  "all_passed": true,
+  "checkpoint_binding": {
+    "binding_digest": "946d9b398a96f124a97e51003f1d8e99035761aa593b39d4cf27c5ad3fc09f44",
+    "input_shas": {
+      "part_a_json_sha256": "9ba2707791fa70978db2c65074731a5e7d63139eac29ddc007e1326dfb7f52bf",
+      "part_a_jsonl_sha256": "50e379d27143efe815197235dcdabd8f5ba64b4d2fc35f60348b3e0b805618d5",
+      "part_b_json_sha256": "efb55d9c2fa973535db2425e7640f850e8c71dd3d861ed47fa473b5878b72437",
+      "part_c_json_sha256": "2de83c8b5f548c41f6b6ef2cd4b5eff4c2ea4119defb2b6a58e65a667fe12f00"
+    },
+    "solver_tag": "aj1_1_combined",
+    "verifier_sha": "a1a93c7158ad94c60f333a80421de882ab13c0e9acdc58299129c2083662a45c"
+  },
+  "checks": {
+    "part_a_ibm_gross_2split_sanity_passed": true,
+    "part_a_live_drat_replays_all_verified": true,
+    "part_a_symons192_exact_d_eq_16_100pct": true,
+    "part_a_weight16_positive_witness_valid": true,
+    "part_b_all_8_points_zero_syndrome_mismatches": true,
+    "part_b_gate1_1000_cluster_parity_passed": true,
+    "part_b_zero_ldl_stl_spills_4_cubins": true,
+    "part_c_all_4_champion_points_clean_and_zero_mismatches": true
+  },
+  "clay_proof": 0,
+  "input_shas": {
+    "part_a_json_sha256": "9ba2707791fa70978db2c65074731a5e7d63139eac29ddc007e1326dfb7f52bf",
+    "part_a_jsonl_sha256": "50e379d27143efe815197235dcdabd8f5ba64b4d2fc35f60348b3e0b805618d5",
+    "part_b_json_sha256": "efb55d9c2fa973535db2425e7640f850e8c71dd3d861ed47fa473b5878b72437",
+    "part_c_json_sha256": "2de83c8b5f548c41f6b6ef2cd4b5eff4c2ea4119defb2b6a58e65a667fe12f00"
+  },
+  "milestone": "AJ1.1",
+  "part_a_symons192_and_champions_drat": {
+    "QPU": false,
+    "champions_2split_drat": {
+      "champion1_f8_196_12": {
+        "A": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "B": [
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "drat_certified_lower_bound": 14,
+        "grid": [
+          14,
+          7
+        ],
+        "k": 12,
+        "lb_ladder": {
+          "w13": {
+            "X": {
+              "base_cnf_sha256": "817ff450ca4369b50260fd488b605d5e5a19ca133b4a5d54534cc1b342135a65",
+              "branch_a_leaves": 217,
+              "branch_a_partition_fraction": "1/1",
+              "branch_a_partition_pct": 100.0,
+              "branch_b_leaf": {
+                "drat_bytes": 354827,
+                "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/F8_196_X_w13_BranchB.drat",
+                "drat_sha256": "3e9f1b22a4a208957221934bdfe5f0198c8247b2997633fff5625b3724f1b16e",
+                "tag": "F8_196_X_w13_BranchB",
+                "wall_s": 0.082
+              },
+              "code_tag": "F8_196",
+              "max_w": 13,
+              "prefix_free": true,
+              "sector": "X",
+              "status": "UNSAT_CERTIFIED",
+              "total_drat_bytes": 8197652210,
+              "wall_s": 573.373
+            },
+            "Z": {
+              "base_cnf_sha256": "61447d1f929e3b4b1f6969bc8d7643a1dcf4e34a4ef099cac30bff473b333bab",
+              "branch_a_leaves": 151,
+              "branch_a_partition_fraction": "1/1",
+              "branch_a_partition_pct": 100.0,
+              "branch_b_leaf": {
+                "drat_bytes": 10478,
+                "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/F8_196_Z_w13_BranchB.drat",
+                "drat_sha256": "f8731cf9d831669e08f9c9a87f19f9b6c26ecc0a3b3d0990f9997f28d5df2d26",
+                "tag": "F8_196_Z_w13_BranchB",
+                "wall_s": 0.009
+              },
+              "code_tag": "F8_196",
+              "max_w": 13,
+              "prefix_free": true,
+              "sector": "Z",
+              "status": "UNSAT_CERTIFIED",
+              "total_drat_bytes": 5267455495,
+              "wall_s": 520.667
+            }
+          },
+          "w14": {
+            "X": {
+              "base_cnf_sha256": "71dcf56b9c4dacaa0ee167960bc69b2f708a209c9c42f037def68adc42410bfb",
+              "branch_a_leaves": 144,
+              "branch_a_partition_fraction": "439/512",
+              "branch_a_partition_pct": 85.7422,
+              "branch_b_leaf": {
+                "drat_bytes": 334159,
+                "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/F8_196_X_w14_BranchB.drat",
+                "drat_sha256": "70ba03042f815c98afc7d5a78a195040f0c70af8dd9e74831933cfd0677ab260",
+                "tag": "F8_196_X_w14_BranchB",
+                "wall_s": 0.078
+              },
+              "code_tag": "F8_196",
+              "max_w": 14,
+              "prefix_free": true,
+              "sector": "X",
+              "status": "BUDGET_EXHAUSTED",
+              "total_drat_bytes": 3814034806,
+              "wall_s": 419.782
+            },
+            "Z": {
+              "base_cnf_sha256": "cde84f9bbc400fdddd440d6da17aebabcc4c65dad948b4cfc4f1cdb12f04929e",
+              "branch_a_leaves": 166,
+              "branch_a_partition_fraction": "917/1024",
+              "branch_a_partition_pct": 89.5508,
+              "branch_b_leaf": {
+                "drat_bytes": 6685,
+                "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/F8_196_Z_w14_BranchB.drat",
+                "drat_sha256": "7b65d6f23183d5493cf62575b32a5807d548ab5aa8950fb528db62b1cf7b4aa4",
+                "tag": "F8_196_Z_w14_BranchB",
+                "wall_s": 0.008
+              },
+              "code_tag": "F8_196",
+              "max_w": 14,
+              "prefix_free": true,
+              "sector": "Z",
+              "status": "BUDGET_EXHAUSTED",
+              "total_drat_bytes": 4819315173,
+              "wall_s": 457.454
+            }
+          }
+        },
+        "n": 196,
+        "witness_w17_X": {
+          "base_cnf_sha256": "4430ce27a6be444f14f2dff59d55faf95c9b73219850fd20ca6cd6c76d2ef942",
+          "branch_b_leaf": {
+            "drat_bytes": 534275,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/F8_196_X_w17_BranchB.drat",
+            "drat_sha256": "4680ba6bc25bb47488f44f698da8d69635a2b77c6a55f1b856090d53fdd98893",
+            "tag": "F8_196_X_w17_BranchB",
+            "wall_s": 0.149
+          },
+          "code_tag": "F8_196",
+          "max_w": 17,
+          "sector": "X",
+          "status": "SAT",
+          "wall_s": 76.214,
+          "witness_check": {
+            "logical_anticommutes": true,
+            "not_in_stabilizer": true,
+            "syndrome_zero": true,
+            "valid": true,
+            "weight": 17
+          },
+          "witness_support": [
+            0,
+            17,
+            27,
+            40,
+            73,
+            75,
+            85,
+            88,
+            114,
+            123,
+            124,
+            126,
+            132,
+            149,
+            171,
+            185,
+            195
+          ]
+        },
+        "witness_w17_Z": {
+          "base_cnf_sha256": "81fc5dbeb2fb3c20517b420aa7595f8179af24d033321bd3545a91ddd5f569fe",
+          "branch_b_leaf": {
+            "drat_bytes": 16470,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/F8_196_Z_w17_BranchB.drat",
+            "drat_sha256": "f0bd20dc036e98404c24846074aa3423d9bb0ba28d87717d59daf430016a9b1d",
+            "tag": "F8_196_Z_w17_BranchB",
+            "wall_s": 0.011
+          },
+          "code_tag": "F8_196",
+          "max_w": 17,
+          "sector": "Z",
+          "status": "SAT",
+          "wall_s": 3.381,
+          "witness_check": {
+            "logical_anticommutes": true,
+            "not_in_stabilizer": true,
+            "syndrome_zero": true,
+            "valid": true,
+            "weight": 17
+          },
+          "witness_support": [
+            0,
+            72,
+            96,
+            98,
+            119,
+            127,
+            129,
+            136,
+            144,
+            159,
+            162,
+            169,
+            179,
+            184,
+            186,
+            192,
+            194
+          ]
+        }
+      },
+      "champion2_beta_180_16": {
+        "A": [
+          [
+            5,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            19,
+            2
+          ]
+        ],
+        "B": [
+          [
+            0,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            16,
+            0
+          ]
+        ],
+        "X_w12": {
+          "base_cnf_sha256": "cd6e1f0bb100db2c49b52c87959fbd387d2db39bf256568abb5a5742fba01efb",
+          "branch_a_leaves": 60,
+          "branch_a_partition_fraction": "1/1",
+          "branch_a_partition_pct": 100.0,
+          "branch_b_leaf": {
+            "drat_bytes": 449425,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/Beta180_X_w12_BranchB.drat",
+            "drat_sha256": "af02ff369b8a9a95b7fc4def57491eb11fdaf2b9d2a3e074f8a4a0240152d53d",
+            "tag": "Beta180_X_w12_BranchB",
+            "wall_s": 0.101
+          },
+          "code_tag": "Beta180",
+          "max_w": 12,
+          "prefix_free": true,
+          "sector": "X",
+          "status": "UNSAT_CERTIFIED",
+          "total_drat_bytes": 2054682406,
+          "wall_s": 220.791
+        },
+        "X_w13": {
+          "base_cnf_sha256": "eb3b947d4b0bffae4a4ab5dbded3db370efe77dfc593429c67ab2effe8527b92",
+          "branch_b_leaf": {
+            "drat_bytes": 484871,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/Beta180_X_w13_BranchB.drat",
+            "drat_sha256": "ae77f06d491e58c3ac7a03c2408099fc2c8fc93271b03ce32d6a0a02725c089d",
+            "tag": "Beta180_X_w13_BranchB",
+            "wall_s": 0.135
+          },
+          "code_tag": "Beta180",
+          "max_w": 13,
+          "sector": "X",
+          "status": "SAT",
+          "wall_s": 91.69,
+          "witness_check": {
+            "logical_anticommutes": true,
+            "not_in_stabilizer": true,
+            "syndrome_zero": true,
+            "valid": true,
+            "weight": 13
+          },
+          "witness_support": [
+            0,
+            6,
+            15,
+            20,
+            24,
+            33,
+            48,
+            66,
+            68,
+            77,
+            94,
+            100,
+            134
+          ]
+        },
+        "Z_w12": {
+          "base_cnf_sha256": "3a47ad89ab88c48bb0252b394783efdbd3718e9cb82371298b5b80e9a3f13ed0",
+          "branch_a_leaves": 62,
+          "branch_a_partition_fraction": "1/1",
+          "branch_a_partition_pct": 100.0,
+          "branch_b_leaf": {
+            "drat_bytes": 6431,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/Beta180_Z_w12_BranchB.drat",
+            "drat_sha256": "94b853bb816b3642be39d650a57ea8a9d1bb62f0ffa3e129784a410ce515833a",
+            "tag": "Beta180_Z_w12_BranchB",
+            "wall_s": 0.005
+          },
+          "code_tag": "Beta180",
+          "max_w": 12,
+          "prefix_free": true,
+          "sector": "Z",
+          "status": "UNSAT_CERTIFIED",
+          "total_drat_bytes": 1944946560,
+          "wall_s": 283.342
+        },
+        "Z_w13": {
+          "base_cnf_sha256": "7cc5be94e8fbf35da9eca3b84a74a694c1d3aeb93107a35bd2f44c39a6ece91b",
+          "branch_b_leaf": {
+            "drat_bytes": 6820,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/Beta180_Z_w13_BranchB.drat",
+            "drat_sha256": "063217ec9250f07ab82d726f047a890a445640d844dcf21fe6c4d7c2c9599e5d",
+            "tag": "Beta180_Z_w13_BranchB",
+            "wall_s": 0.004
+          },
+          "code_tag": "Beta180",
+          "max_w": 13,
+          "sector": "Z",
+          "status": "SAT",
+          "wall_s": 10.173,
+          "witness_check": {
+            "logical_anticommutes": true,
+            "not_in_stabilizer": true,
+            "syndrome_zero": true,
+            "valid": true,
+            "weight": 13
+          },
+          "witness_support": [
+            0,
+            53,
+            84,
+            94,
+            110,
+            118,
+            119,
+            136,
+            151,
+            160,
+            167,
+            169,
+            178
+          ]
+        },
+        "extra": {},
+        "grid": [
+          30,
+          3
+        ],
+        "k": 16,
+        "n": 180,
+        "settled_exact_d13": true
+      },
+      "ibm_gross_2split_sanity": {
+        "passed": true,
+        "w11": {
+          "base_cnf_sha256": "f16679f0dfee0d29b7510f89b5d3499422d54e2dbd5b3f2b4a46572ac8991c70",
+          "branch_a_leaves": 1,
+          "branch_a_partition_pct": 100.0,
+          "branch_a_root_drat": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/IBM_Gross_Z_w11_BranchA_root.drat",
+          "branch_a_root_sha256": "124a436592deb0a878ee9f27d11ea77b7fafe735d91495240425b0a2702536b7",
+          "branch_b_leaf": {
+            "drat_bytes": 4010,
+            "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/champions_drat/IBM_Gross_Z_w11_BranchB.drat",
+            "drat_sha256": "3e039debc20310133ff3d00b7b9519db5cace3fe0f72f31b0a45e92ff1d0c551",
+            "tag": "IBM_Gross_Z_w11_BranchB",
+            "wall_s": 0.004
+          },
+          "code_tag": "IBM_Gross",
+          "max_w": 11,
+          "sector": "Z",
+          "status": "UNSAT_CERTIFIED",
+          "total_drat_bytes": 15081989,
+          "wall_s": 6.762
+        },
+        "w12": {
+          "base_cnf_sha256": "221e52e91d00c87b31e873ed24502d65503df76192dfeb8c9fcd4aa1171cd6a9",
+          "code_tag": "IBM_Gross",
+          "max_w": 12,
+          "sector": "Z",
+          "status": "SAT",
+          "wall_s": 0.009,
+          "witness_check": {
+            "logical_anticommutes": true,
+            "not_in_stabilizer": true,
+            "syndrome_zero": true,
+            "valid": true,
+            "weight": 12
+          },
+          "witness_support": [
+            72,
+            87,
+            93,
+            96,
+            99,
+            105,
+            108,
+            123,
+            129,
+            132,
+            135,
+            141
+          ]
+        }
+      },
+      "wall_s": 2663.673
+    },
+    "checkpoint_binding": {
+      "binding_digest": "f95b5538a9302db14436f150e575d03c326d2168da876786a741cfc4ee22526a",
+      "input_shas": {
+        "ag2_2_sector_sym_lean_sha256": "2e3fbcfe5a720267aeb98b32e4fb700c451a12e3c3e86bbb260d32faf930519e",
+        "ai1_1_symons192_jsonl_sha256": "5b81cd98e4a40a699f6691a911cdf7a5c4153a71eba14cb53a769d7f72045502",
+        "symons192_base_cnf_w15_sha256": "2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746"
+      },
+      "solver_tag": "aj1_1_part_a_28core_drat",
+      "verifier_sha": "2d34057e647b4615bcb31f0a3572df0ddd5ec2b5ffef1e415211548d0fe2dd02"
+    },
+    "clay_proof": 0,
+    "input_shas": {
+      "ag2_2_sector_sym_lean_sha256": "2e3fbcfe5a720267aeb98b32e4fb700c451a12e3c3e86bbb260d32faf930519e",
+      "ai1_1_symons192_jsonl_sha256": "5b81cd98e4a40a699f6691a911cdf7a5c4153a71eba14cb53a769d7f72045502",
+      "symons192_base_cnf_w15_sha256": "2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746"
+    },
+    "milestone": "AJ1.1_Part_A",
+    "symons192_grand_closure": {
+      "A": [
+        [
+          9,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          19,
+          2
+        ]
+      ],
+      "B": [
+        [
+          22,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "ai1_1_jsonl_sha256": "5b81cd98e4a40a699f6691a911cdf7a5c4153a71eba14cb53a769d7f72045502",
+      "base_cnf_w15_sha256": "2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746",
+      "code_id": "Symons-192-20-w8",
+      "drat_certified_lower_bound": 16,
+      "encoding_efficiency_kd2_over_n": 26.6667,
+      "exact_d": 16,
+      "exact_distance_settled": true,
+      "exact_upper_bound_witness_weight": 16,
+      "final_witness_check": {
+        "logical_anticommutes": true,
+        "not_in_rowspace_HZ": true,
+        "syndrome_zero": true,
+        "valid": true,
+        "weight": 16
+      },
+      "k": 20,
+      "l": 24,
+      "live_drat_audit_replays": [
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round31-2026-12-03/AG1/AG1.1/drat_proofs/Symons192_ag_w15_secR.drat",
+          "drat_sha256": "de6ad90d6727814ca3b26d3fade92d46044b9b6559d308aabbee1ed57d6beeb6",
+          "rc": 0,
+          "tag": "Symons192_ag_w15_secR",
+          "verified": true,
+          "wall_s": 0.124
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C02052_d16.drat",
+          "drat_sha256": "6229740b5028c0dc2de947eda321e1b74464edcfe5c1de8eaa62dbe13ad1c1f7",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C02052_d16",
+          "verified": true,
+          "wall_s": 1.528
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C02307_d14.drat",
+          "drat_sha256": "ce44c49e55c8bb23b891a810082eacbf16f687d1539bf85379320094f914f9bb",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C02307_d14",
+          "verified": true,
+          "wall_s": 34.423
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C02684_d15.drat",
+          "drat_sha256": "c5491a663c4d04a268776d15a84b9945ef34eac2edd471199d8787375cb8547f",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C02684_d15",
+          "verified": true,
+          "wall_s": 4.156
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C02999_d13.drat",
+          "drat_sha256": "c04e403da3992f79b3f55d9c271557d442eba6dda24bde64b7c512fe24abf521",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C02999_d13",
+          "verified": true,
+          "wall_s": 10.141
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C03294_d18.drat",
+          "drat_sha256": "4995a5a3cfddff0028c5fd9a40fcdf0287a1db007348fc856b89b4d744ca3624",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C03294_d18",
+          "verified": true,
+          "wall_s": 40.3
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C03670_d14.drat",
+          "drat_sha256": "feb3d4972a5db423b088e808997754871aa09ada63593daca8ca51e8820de1c5",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C03670_d14",
+          "verified": true,
+          "wall_s": 5.755
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/drat_proofs/Symons192_ai_w15_C03996_d12.drat",
+          "drat_sha256": "75a2656ec6488bf4c8e6389f3527fbef33037b42fbcee1e9b96bcef1b1db3bfa",
+          "rc": 0,
+          "tag": "Symons192_ai_w15_C03996_d12",
+          "verified": true,
+          "wall_s": 17.84
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05037_d14.drat",
+          "drat_sha256": "d6c0895dcd5c4dd0b92626c2a69ba58a6e40690e808d3248190a18f7fbb29a22",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05037_d14",
+          "verified": true,
+          "wall_s": 5.166
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05158_d15.drat",
+          "drat_sha256": "7e19c55d7e6a551fa7cb733813566afeacd69ec6fd688e20c4538d6287f13d50",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05158_d15",
+          "verified": true,
+          "wall_s": 1.808
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05249_d17.drat",
+          "drat_sha256": "c657d4799e32c8b642bdb0f4b53bc6afff2ad9e24e62dc567264bd81af65122d",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05249_d17",
+          "verified": true,
+          "wall_s": 5.635
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05333_d18.drat",
+          "drat_sha256": "e91df84ac4f4cfce4c4a86423a8108be7d6125461fc06c610a6606cb87f7f101",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05333_d18",
+          "verified": true,
+          "wall_s": 2.816
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05363_d18.drat",
+          "drat_sha256": "f0d904c3e197e6b37ddf528624e9cc11d2d08795e26fbb801614c56f6d5e8afa",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05363_d18",
+          "verified": true,
+          "wall_s": 55.526
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05413_d19.drat",
+          "drat_sha256": "837a0d456ce6ac3ea536b66efcfbb5f24a7618ab8fba636dc66662f9111b54d4",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05413_d19",
+          "verified": true,
+          "wall_s": 71.102
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05518_d20.drat",
+          "drat_sha256": "f35e2729ca3b5c99ae43d58d320ea093c88aba6685439b8694cb24e119c98a94",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05518_d20",
+          "verified": true,
+          "wall_s": 2.755
+        },
+        {
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/drat_proofs/Symons192_aj_w15_C05542_d20.drat",
+          "drat_sha256": "55a9b3a663fc12ede93717c84c59b1bae000daf0b5cc382e64b16d8cc4417baf",
+          "rc": 0,
+          "tag": "Symons192_aj_w15_C05542_d20",
+          "verified": true,
+          "wall_s": 42.183
+        }
+      ],
+      "m": 4,
+      "n": 192,
+      "published_reference": "Symons-Rajput-Browne arXiv:2511.13560 (published [[192, 20, <= 16]])",
+      "sector_symmetry_proof": "AG2.2 ANTIGRAVITY_AG2_2_AbelianBBSectorSymmetry.lean (Lean 4.36.0 + nanoda_bin universal d_X = d_Z)",
+      "status_label": "EXACT_DRAT_CERTIFIED_d_eq_16",
+      "w15_settlement": {
+        "aj1_1_drat_files_on_disk": 315,
+        "aj1_1_stray_unreferenced_files": 0,
+        "full_jsonl_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round34-2026-12-05/AJ1/AJ1.1/symons192_w15_full_leaves.jsonl",
+        "full_jsonl_sha256": "50e379d27143efe815197235dcdabd8f5ba64b4d2fc35f60348b3e0b805618d5",
+        "inherited_ag1_1_leaves": 335,
+        "inherited_ah1_1_leaves": 240,
+        "inherited_ai1_1_leaves": 1168,
+        "new_aj1_1_drat_bytes": 31849300080,
+        "new_aj1_1_leaves": 315,
+        "partition_fraction": "1/1",
+        "partition_pct": 100.0,
+        "prefix_free": true,
+        "remaining_cubes": 0,
+        "sec_r_leaf": {
+          "drat_bytes": 417593,
+          "drat_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round31-2026-12-03/AG1/AG1.1/drat_proofs/Symons192_ag_w15_secR.drat",
+          "drat_sha256": "de6ad90d6727814ca3b26d3fade92d46044b9b6559d308aabbee1ed57d6beeb6",
+          "kind": "sec_r",
+          "max_w": 15,
+          "origin": "AG1.1",
+          "tag": "Symons192_ag_w15_secR",
+          "wall_s": 0.135
+        },
+        "status": "UNSAT_CERTIFIED",
+        "total_drat_bytes_combined": 135987766876,
+        "total_sec_l_leaves": 2058
+      },
+      "wall_s": 2926.425,
+      "witness_support": [
+        29,
+        49,
+        60,
+        68,
+        75,
+        83,
+        87,
+        91,
+        103,
+        121,
+        126,
+        161,
+        177,
+        182,
+        187,
+        189
+      ]
+    },
+    "total_wall_s": 5590.099,
+    "uploaded": false
+  },
+  "part_b_gpu_coset_lse": {
+    "QPU": false,
+    "all_zero_ldl_stl_spills": true,
+    "all_zero_syndrome_mismatches": true,
+    "checkpoint_binding": {
+      "binding_digest": "6f732f4ddf9b0b377c0fb340aa9f854c56aec758b3b8282abad3093c05184a89",
+      "input_shas": {
+        "aj1_1_bridge_kernels_cu_sha256": "4d1317ee1a2c8a6983699f98163cdd24bfb96b562259aab038050a0d4cb04fd3",
+        "c33_part_b_ref_sha256": "90c7a45b85e5e0255990c4a88e93a82fa03418bf3935ef0d3c0381383dd01712",
+        "dem_AGY-BB-192-24-12-w8::X": "35837ce207e0b07a2dfeda382d9fe74aa04be40c913c7df0b6d20207b41a8f70",
+        "dem_AGY-BB-192-24-12-w8::Z": "c6ee61b41d4f6e1eecbbc76f107c7d67f2aa0ecfdd0f8c1046163d4cd0f0e2df",
+        "dem_IBM-Gross-144-12-12-w6::X": "7866780da5cda90d377abb1120540b05b7d91a9981f99de709130756104a020d",
+        "dem_IBM-Gross-144-12-12-w6::Z": "eceddcc729f88f76b1b941927c5628e6e750bd5b682ca095999f71980c4ca815",
+        "dem_Symons-144-14-14-w8::X": "c9f75d38c1b6c541f58f9f9c89c827abca0ac7dab5bf18c71ca93179e0e23737",
+        "dem_Symons-144-14-14-w8::Z": "4c16264f9e9af8874f6cd8aede780cd8c28cb3255ca64524043729cbc68dc368",
+        "dem_Symons-192-20-w8::X": "1743875e21fe4a26228e532e82ba2cf1937862cb66eefb52ff01aca64eec68ec",
+        "dem_Symons-192-20-w8::Z": "52e1bcdfe27fef1dde68d05523a92a26eb9e060e6374ea3a1da550a5d43bc87b",
+        "extract_unsat_clusters_sm86_c34_fixed_cu_sha256": "cc81439f22ccec67600e954f882af407d2d685a17a2f71e432752c66d9b467de",
+        "extract_unsat_clusters_sm86_upstream_cu_sha256": "f19be791c53cd74ac2b807675357ee7be2b1f08989d75e09d7e388164ae8f582",
+        "nvrtc_sm86_c34_py_sha256": "bd39cdd04d6ddaec5918c1179b191978c1ba8a70d07a13b1466856b1c472986e",
+        "osd0_fallback_cpp_sha256": "8ad454ab7f9d4342e9a40521224fb4d68fa1742123c46ed8c4769eaad7cdff1d",
+        "relay_bp_sm86_cu_sha256": "1cb1cdf35b5b53085998e43293ca9f92ba1043789c887a657f02af3f41b8f571",
+        "seed_AGY-BB-192-24-12-w8::X": "2e604ea4b82bd112379b0846377b0a362d8b146abad6946cec146120d64357ec",
+        "seed_AGY-BB-192-24-12-w8::Z": "b65ccc654e563f26e5a4eb57ddf6cd77aa5c108edf9e5c3eac62bc6055d239d9",
+        "seed_IBM-Gross-144-12-12-w6::X": "a2000020b1c0a5aa275313f2f51415e4a808a5b68cbd72106b7ed5d54f8bfb4c",
+        "seed_IBM-Gross-144-12-12-w6::Z": "eafccf4b237b655a41c8a17bf0caf82ec9e127fada6c0398be1a1bb3dee6c0d6",
+        "seed_Symons-144-14-14-w8::X": "aca812dff0dc7c7f2a3b250322e6225aa19da224bfe80c24816ba8d7d1614910",
+        "seed_Symons-144-14-14-w8::Z": "e10f778e2eff060d7b46cfab46d039bd3fdd144056de814d3a5caad05f04d549",
+        "seed_Symons-192-20-w8::X": "1432edf6d7fc2371d7c6d387ff474d6fcd7edbcf84f5b5c6dd2370c5ece43a9b",
+        "seed_Symons-192-20-w8::Z": "0ab8bbbcaaf2cb4460cf6775de9c193409ef255af89a62d4046df075b8f8c092",
+        "syn_AGY-BB-192-24-12-w8::X": "c570ec356d8a45f2b8d653cdf4311412288d5fd4acdbf2a6a7a8e32c3d5b117f",
+        "syn_AGY-BB-192-24-12-w8::Z": "c85c751e29a15b99790ffa8556b0a2593aa54ab734043d23f7165e7386b01954",
+        "syn_IBM-Gross-144-12-12-w6::X": "136c18a096d984e8b960a76f301ba5af5460daddf69389b24645b3bab47949cb",
+        "syn_IBM-Gross-144-12-12-w6::Z": "f851bb3efc090161a9e27241fecb7d9c2de93a141f6f587940d90da498293fb1",
+        "syn_Symons-144-14-14-w8::X": "eb3d11aaae503fdcd2747a4471c479f598155cd3b899d55051c483cfd759dd19",
+        "syn_Symons-144-14-14-w8::Z": "5017eae5ec49b2efd4a4180010881f0b623af0c130706f24680b18384333dfbb",
+        "syn_Symons-192-20-w8::X": "196074acd0dbfd8f57d9890c2e5adc26d196e3744decb659fd2fbedc129083b1",
+        "syn_Symons-192-20-w8::Z": "1edebe4f16426edab3e9c8cfe76e37e311ed728d1179f285e2aa8a03ac70b942",
+        "warp_lsd_osd2_64det_coset_cu_sha256": "dfc0d8ebb5fecbe9dc897f5329ef5bdbc1112f6998afa37fa34781eb9e8c5f20"
+      },
+      "solver_tag": "cuda_sm86_relay_bp_csr_warp_lsd_osd2_coset_lse",
+      "verifier_sha": "dbdf7f3d26042e2e774211c8193b609f7fb70f9cd8917956b1c3062d88a4d2e9"
+    },
+    "clay_proof": 0,
+    "cubin_audit": {
+      "aj1_1_bridge_kernels": {
+        "cubin_bytes": 22056,
+        "cubin_sha256": "ffaa4262e7a0e5e56ed89a7ead80e7f762ed8771006484633faa93259d6cf5a1",
+        "kernel_attrs": {
+          "apply_osd2_updates_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 18,
+            "shared_size_bytes": 0
+          },
+          "mark_rank_def_overflow_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 8,
+            "shared_size_bytes": 0
+          },
+          "pack_coset_jobs_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 28,
+            "shared_size_bytes": 0
+          },
+          "reduce_relay_wave_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 31,
+            "shared_size_bytes": 4
+          },
+          "verify_and_commit_osd2_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 40,
+            "shared_size_bytes": 1024
+          }
+        },
+        "sass_counts": {
+          "FADD": 0,
+          "FFMA": 0,
+          "FMNMX": 0,
+          "FMUL": 0,
+          "LDG.": 110,
+          "LDL_spills": 0,
+          "LDS.": 0,
+          "LOP3": 39,
+          "SHFL": 0,
+          "STG.": 25,
+          "STL_spills": 0,
+          "STS.": 0
+        }
+      },
+      "extract_unsat_clusters_sm86_fixed": {
+        "cubin_bytes": 31272,
+        "cubin_sha256": "ed9ac1d333d86c492e99761a6214d7092ef5363f89b6cec9b8691f602014a6fd",
+        "kernel_attrs": {
+          "extract_unsat_clusters_csr_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 48,
+            "shared_size_bytes": 8484
+          }
+        },
+        "sass_counts": {
+          "FADD": 1,
+          "FFMA": 0,
+          "FMNMX": 0,
+          "FMUL": 0,
+          "LDG.": 83,
+          "LDL_spills": 0,
+          "LDS.": 99,
+          "LOP3": 153,
+          "SHFL": 1,
+          "STG.": 20,
+          "STL_spills": 0,
+          "STS.": 5
+        }
+      },
+      "relay_bp_sm86": {
+        "cubin_bytes": 55392,
+        "cubin_sha256": "447b0506c5d93f1f1b49dbb0cb6ea63ba28eb29813418d987a9ffad7bbc45a89",
+        "kernel_attrs": {
+          "relay_bp_disordered_legs_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 48,
+            "shared_size_bytes": 2048
+          },
+          "relay_bp_leg0_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 1024,
+            "num_regs": 48,
+            "shared_size_bytes": 2048
+          }
+        },
+        "sass_counts": {
+          "FADD": 89,
+          "FFMA": 1,
+          "FMNMX": 16,
+          "FMUL": 29,
+          "LDG.": 418,
+          "LDL_spills": 0,
+          "LDS.": 0,
+          "LOP3": 116,
+          "SHFL": 0,
+          "STG.": 70,
+          "STL_spills": 0,
+          "STS.": 0
+        }
+      },
+      "warp_lsd_osd2_64det_coset": {
+        "cubin_bytes": 42928,
+        "cubin_sha256": "3e2b46097a72bebc10bd319227ab3f113fce794096e213820a2b4e50a310629f",
+        "kernel_attrs": {
+          "warp_lsd_osd2_64det_coset_kernel": {
+            "local_size_bytes": 0,
+            "max_threads_per_block": 256,
+            "num_regs": 56,
+            "shared_size_bytes": 36256
+          }
+        },
+        "sass_counts": {
+          "FADD": 78,
+          "FFMA": 304,
+          "FMNMX": 23,
+          "FMUL": 52,
+          "LDG.": 17,
+          "LDL_spills": 0,
+          "LDS.": 31,
+          "LOP3": 219,
+          "SHFL": 37,
+          "STG.": 6,
+          "STL_spills": 0,
+          "STS.": 22
+        }
+      }
+    },
+    "gate1_parity_1000_clusters": {
+      "clusters_tested": 1000,
+      "coset_lse_winner_parity_matches": 1000,
+      "err_bitmap_exact_matches": 998,
+      "gpu_syndrome_mismatches": 0,
+      "non_rank_def_clusters": 1000,
+      "passed": true,
+      "rank_def_parity_matches": 1000,
+      "wall_s": 4.11
+    },
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_telemetry": {
+      "max_gpu_util_pct": 100,
+      "mean_gpu_util_pct": 93.16,
+      "n_samples": 1463,
+      "peak_power_w": 326.1,
+      "peak_vram_mib": 2455
+    },
+    "honest_framing_note": "Exact seed-matched 50,000-shot, 12-round, p=0.0020 Stim DEM benchmark (400,000 total shots, bit-identical dem_sha256 and syndrome_sha256 to C33 AI1.1). Every regression vs BP+OSD_CS(4) and every CPU fallback/overflow shot is reported explicitly. Classical GPU simulation only; QPU=false.",
+    "honest_regressions_vs_bposd4": [
+      {
+        "bposd4_errors": 17,
+        "fisher_p": 0.00455,
+        "gpu_coset_lse_errors": 39,
+        "point": "AGY-BB-192-24-12-w8::X"
+      },
+      {
+        "bposd4_errors": 8,
+        "fisher_p": 0.010662,
+        "gpu_coset_lse_errors": 23,
+        "point": "IBM-Gross-144-12-12-w6::X"
+      },
+      {
+        "bposd4_errors": 5,
+        "fisher_p": 0.004073,
+        "gpu_coset_lse_errors": 20,
+        "point": "IBM-Gross-144-12-12-w6::Z"
+      },
+      {
+        "bposd4_errors": 25,
+        "fisher_p": 0.022416,
+        "gpu_coset_lse_errors": 45,
+        "point": "Symons-144-14-14-w8::X"
+      },
+      {
+        "bposd4_errors": 19,
+        "fisher_p": 3.4e-05,
+        "gpu_coset_lse_errors": 55,
+        "point": "Symons-144-14-14-w8::Z"
+      }
+    ],
+    "improvements_vs_c33_relay_L32_osd0": [
+      {
+        "c33_relay_L32_osd0_errors": 25,
+        "fisher_p": 0.885406,
+        "gpu_coset_lse_errors": 23,
+        "point": "IBM-Gross-144-12-12-w6::X"
+      },
+      {
+        "c33_relay_L32_osd0_errors": 46,
+        "fisher_p": 1.0,
+        "gpu_coset_lse_errors": 45,
+        "point": "Symons-144-14-14-w8::X"
+      }
+    ],
+    "input_shas": {
+      "aj1_1_bridge_kernels_cu_sha256": "4d1317ee1a2c8a6983699f98163cdd24bfb96b562259aab038050a0d4cb04fd3",
+      "c33_part_b_ref_sha256": "90c7a45b85e5e0255990c4a88e93a82fa03418bf3935ef0d3c0381383dd01712",
+      "dem_AGY-BB-192-24-12-w8::X": "35837ce207e0b07a2dfeda382d9fe74aa04be40c913c7df0b6d20207b41a8f70",
+      "dem_AGY-BB-192-24-12-w8::Z": "c6ee61b41d4f6e1eecbbc76f107c7d67f2aa0ecfdd0f8c1046163d4cd0f0e2df",
+      "dem_IBM-Gross-144-12-12-w6::X": "7866780da5cda90d377abb1120540b05b7d91a9981f99de709130756104a020d",
+      "dem_IBM-Gross-144-12-12-w6::Z": "eceddcc729f88f76b1b941927c5628e6e750bd5b682ca095999f71980c4ca815",
+      "dem_Symons-144-14-14-w8::X": "c9f75d38c1b6c541f58f9f9c89c827abca0ac7dab5bf18c71ca93179e0e23737",
+      "dem_Symons-144-14-14-w8::Z": "4c16264f9e9af8874f6cd8aede780cd8c28cb3255ca64524043729cbc68dc368",
+      "dem_Symons-192-20-w8::X": "1743875e21fe4a26228e532e82ba2cf1937862cb66eefb52ff01aca64eec68ec",
+      "dem_Symons-192-20-w8::Z": "52e1bcdfe27fef1dde68d05523a92a26eb9e060e6374ea3a1da550a5d43bc87b",
+      "extract_unsat_clusters_sm86_c34_fixed_cu_sha256": "cc81439f22ccec67600e954f882af407d2d685a17a2f71e432752c66d9b467de",
+      "extract_unsat_clusters_sm86_upstream_cu_sha256": "f19be791c53cd74ac2b807675357ee7be2b1f08989d75e09d7e388164ae8f582",
+      "nvrtc_sm86_c34_py_sha256": "bd39cdd04d6ddaec5918c1179b191978c1ba8a70d07a13b1466856b1c472986e",
+      "osd0_fallback_cpp_sha256": "8ad454ab7f9d4342e9a40521224fb4d68fa1742123c46ed8c4769eaad7cdff1d",
+      "relay_bp_sm86_cu_sha256": "1cb1cdf35b5b53085998e43293ca9f92ba1043789c887a657f02af3f41b8f571",
+      "seed_AGY-BB-192-24-12-w8::X": "2e604ea4b82bd112379b0846377b0a362d8b146abad6946cec146120d64357ec",
+      "seed_AGY-BB-192-24-12-w8::Z": "b65ccc654e563f26e5a4eb57ddf6cd77aa5c108edf9e5c3eac62bc6055d239d9",
+      "seed_IBM-Gross-144-12-12-w6::X": "a2000020b1c0a5aa275313f2f51415e4a808a5b68cbd72106b7ed5d54f8bfb4c",
+      "seed_IBM-Gross-144-12-12-w6::Z": "eafccf4b237b655a41c8a17bf0caf82ec9e127fada6c0398be1a1bb3dee6c0d6",
+      "seed_Symons-144-14-14-w8::X": "aca812dff0dc7c7f2a3b250322e6225aa19da224bfe80c24816ba8d7d1614910",
+      "seed_Symons-144-14-14-w8::Z": "e10f778e2eff060d7b46cfab46d039bd3fdd144056de814d3a5caad05f04d549",
+      "seed_Symons-192-20-w8::X": "1432edf6d7fc2371d7c6d387ff474d6fcd7edbcf84f5b5c6dd2370c5ece43a9b",
+      "seed_Symons-192-20-w8::Z": "0ab8bbbcaaf2cb4460cf6775de9c193409ef255af89a62d4046df075b8f8c092",
+      "syn_AGY-BB-192-24-12-w8::X": "c570ec356d8a45f2b8d653cdf4311412288d5fd4acdbf2a6a7a8e32c3d5b117f",
+      "syn_AGY-BB-192-24-12-w8::Z": "c85c751e29a15b99790ffa8556b0a2593aa54ab734043d23f7165e7386b01954",
+      "syn_IBM-Gross-144-12-12-w6::X": "136c18a096d984e8b960a76f301ba5af5460daddf69389b24645b3bab47949cb",
+      "syn_IBM-Gross-144-12-12-w6::Z": "f851bb3efc090161a9e27241fecb7d9c2de93a141f6f587940d90da498293fb1",
+      "syn_Symons-144-14-14-w8::X": "eb3d11aaae503fdcd2747a4471c479f598155cd3b899d55051c483cfd759dd19",
+      "syn_Symons-144-14-14-w8::Z": "5017eae5ec49b2efd4a4180010881f0b623af0c130706f24680b18384333dfbb",
+      "syn_Symons-192-20-w8::X": "196074acd0dbfd8f57d9890c2e5adc26d196e3744decb659fd2fbedc129083b1",
+      "syn_Symons-192-20-w8::Z": "1edebe4f16426edab3e9c8cfe76e37e311ed728d1179f285e2aa8a03ac70b942",
+      "warp_lsd_osd2_64det_coset_cu_sha256": "dfc0d8ebb5fecbe9dc897f5329ef5bdbc1112f6998afa37fa34781eb9e8c5f20"
+    },
+    "milestone": "AJ1.1_Part_B",
+    "points": {
+      "AGY-BB-192-24-12-w8::X": {
+        "basis": "X",
+        "code_id": "AGY-BB-192-24-12-w8",
+        "dem_sha256": "35837ce207e0b07a2dfeda382d9fe74aa04be40c913c7df0b6d20207b41a8f70",
+        "dem_shape": [
+          1248,
+          16320
+        ],
+        "fisher_p_vs_bposd4": 0.00455,
+        "fisher_p_vs_c33_relay_L32_osd0": 1.0,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 197.246,
+          "bler": 0.00078,
+          "boundary_leak_fallback_shots": 1394,
+          "clusters_32_total": 2954,
+          "clusters_64_total": 20,
+          "cpu_fallback_total_shots": 1394,
+          "cpu_overflow_rate_pct": 2.788,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 711,
+          "gpu_total_solved_pct": 97.212,
+          "gpu_total_solved_shots": 48606,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 3543.81,
+              "batch_wall_ms": 3628.86,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 12905.11,
+              "n_samples": 64,
+              "p50_us_per_shot": 5099.32,
+              "p99_us_per_shot": 58549.92,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 2782.66,
+              "batch_wall_ms": 712.362,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1771.23,
+              "batch_wall_ms": 113.359,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 39,
+          "relay_bp_L16_conv_pct": 95.79,
+          "relay_bp_L16_conv_shots": 47895,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00057067,
+            0.00106603
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 202.76,
+        "ref_BP_OSD_CS4_errors": 17,
+        "ref_C33_Relay_L32_OSD0_errors": 39,
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3211210,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": true,
+        "syndrome_sha256": "c570ec356d8a45f2b8d653cdf4311412288d5fd4acdbf2a6a7a8e32c3d5b117f"
+      },
+      "AGY-BB-192-24-12-w8::Z": {
+        "basis": "Z",
+        "code_id": "AGY-BB-192-24-12-w8",
+        "dem_sha256": "c6ee61b41d4f6e1eecbbc76f107c7d67f2aa0ecfdd0f8c1046163d4cd0f0e2df",
+        "dem_shape": [
+          1248,
+          16320
+        ],
+        "fisher_p_vs_bposd4": 0.267653,
+        "fisher_p_vs_c33_relay_L32_osd0": 1.0,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 202.688,
+          "bler": 0.00076,
+          "boundary_leak_fallback_shots": 1503,
+          "clusters_32_total": 3063,
+          "clusters_64_total": 32,
+          "cpu_fallback_total_shots": 1504,
+          "cpu_overflow_rate_pct": 3.008,
+          "extractor_or_rank_overflow_shots": 1,
+          "gpu_coset_lse_osd2_solved_shots": 671,
+          "gpu_total_solved_pct": 96.992,
+          "gpu_total_solved_shots": 48496,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 3762.88,
+              "batch_wall_ms": 3853.189,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 14765.64,
+              "n_samples": 64,
+              "p50_us_per_shot": 4831.45,
+              "p99_us_per_shot": 58400.77,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 2411.46,
+              "batch_wall_ms": 617.335,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1873.55,
+              "batch_wall_ms": 119.907,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 38,
+          "relay_bp_L16_conv_pct": 95.65,
+          "relay_bp_L16_conv_shots": 47825,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00055379,
+            0.00104292
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 208.45,
+        "ref_BP_OSD_CS4_errors": 28,
+        "ref_C33_Relay_L32_OSD0_errors": 38,
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3211200,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": false,
+        "syndrome_sha256": "c85c751e29a15b99790ffa8556b0a2593aa54ab734043d23f7165e7386b01954"
+      },
+      "IBM-Gross-144-12-12-w6::X": {
+        "basis": "X",
+        "code_id": "IBM-Gross-144-12-12-w6",
+        "dem_sha256": "7866780da5cda90d377abb1120540b05b7d91a9981f99de709130756104a020d",
+        "dem_shape": [
+          936,
+          8784
+        ],
+        "fisher_p_vs_bposd4": 0.010662,
+        "fisher_p_vs_c33_relay_L32_osd0": 0.885406,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 122.23,
+          "bler": 0.00046,
+          "boundary_leak_fallback_shots": 4637,
+          "clusters_32_total": 11814,
+          "clusters_64_total": 11,
+          "cpu_fallback_total_shots": 4637,
+          "cpu_overflow_rate_pct": 9.274,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 2819,
+          "gpu_total_solved_pct": 90.726,
+          "gpu_total_solved_shots": 45363,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 2212.46,
+              "batch_wall_ms": 2265.556,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 9834.0,
+              "n_samples": 64,
+              "p50_us_per_shot": 11489.66,
+              "p99_us_per_shot": 23616.04,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 1868.11,
+              "batch_wall_ms": 478.237,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1217.64,
+              "batch_wall_ms": 77.929,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 23,
+          "relay_bp_L16_conv_pct": 85.088,
+          "relay_bp_L16_conv_shots": 42544,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00030656,
+            0.0006902
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 125.84,
+        "ref_BP_OSD_CS4_errors": 8,
+        "ref_C33_Relay_L32_OSD0_errors": 25,
+        "rounds": 12,
+        "schedule_depth": 7,
+        "seed": 3211010,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": true,
+        "syndrome_sha256": "136c18a096d984e8b960a76f301ba5af5460daddf69389b24645b3bab47949cb"
+      },
+      "IBM-Gross-144-12-12-w6::Z": {
+        "basis": "Z",
+        "code_id": "IBM-Gross-144-12-12-w6",
+        "dem_sha256": "eceddcc729f88f76b1b941927c5628e6e750bd5b682ca095999f71980c4ca815",
+        "dem_shape": [
+          936,
+          8784
+        ],
+        "fisher_p_vs_bposd4": 0.004073,
+        "fisher_p_vs_c33_relay_L32_osd0": 0.742783,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 122.575,
+          "bler": 0.0004,
+          "boundary_leak_fallback_shots": 4634,
+          "clusters_32_total": 11908,
+          "clusters_64_total": 10,
+          "cpu_fallback_total_shots": 4634,
+          "cpu_overflow_rate_pct": 9.268,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 2769,
+          "gpu_total_solved_pct": 90.732,
+          "gpu_total_solved_shots": 45366,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 2373.74,
+              "batch_wall_ms": 2430.709,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 10727.28,
+              "n_samples": 64,
+              "p50_us_per_shot": 11906.89,
+              "p99_us_per_shot": 24437.21,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 2250.1,
+              "batch_wall_ms": 576.025,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1497.33,
+              "batch_wall_ms": 95.829,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 20,
+          "relay_bp_L16_conv_pct": 85.194,
+          "relay_bp_L16_conv_shots": 42597,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00025896,
+            0.0006178
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 126.54,
+        "ref_BP_OSD_CS4_errors": 5,
+        "ref_C33_Relay_L32_OSD0_errors": 17,
+        "rounds": 12,
+        "schedule_depth": 7,
+        "seed": 3211000,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": true,
+        "syndrome_sha256": "f851bb3efc090161a9e27241fecb7d9c2de93a141f6f587940d90da498293fb1"
+      },
+      "Symons-144-14-14-w8::X": {
+        "basis": "X",
+        "code_id": "Symons-144-14-14-w8",
+        "dem_sha256": "c9f75d38c1b6c541f58f9f9c89c827abca0ac7dab5bf18c71ca93179e0e23737",
+        "dem_shape": [
+          936,
+          12240
+        ],
+        "fisher_p_vs_bposd4": 0.022416,
+        "fisher_p_vs_c33_relay_L32_osd0": 1.0,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 148.704,
+          "bler": 0.0009,
+          "boundary_leak_fallback_shots": 1227,
+          "clusters_32_total": 2371,
+          "clusters_64_total": 97,
+          "cpu_fallback_total_shots": 1232,
+          "cpu_overflow_rate_pct": 2.464,
+          "extractor_or_rank_overflow_shots": 5,
+          "gpu_coset_lse_osd2_solved_shots": 643,
+          "gpu_total_solved_pct": 97.536,
+          "gpu_total_solved_shots": 48768,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 2596.72,
+              "batch_wall_ms": 2659.04,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 11517.69,
+              "n_samples": 64,
+              "p50_us_per_shot": 5503.92,
+              "p99_us_per_shot": 45856.6,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 1896.92,
+              "batch_wall_ms": 485.612,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1542.51,
+              "batch_wall_ms": 98.72,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 45,
+          "relay_bp_L16_conv_pct": 96.25,
+          "relay_bp_L16_conv_shots": 48125,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00067273,
+            0.00120395
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 152.86,
+        "ref_BP_OSD_CS4_errors": 25,
+        "ref_C33_Relay_L32_OSD0_errors": 46,
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3211110,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": true,
+        "syndrome_sha256": "eb3d11aaae503fdcd2747a4471c479f598155cd3b899d55051c483cfd759dd19"
+      },
+      "Symons-144-14-14-w8::Z": {
+        "basis": "Z",
+        "code_id": "Symons-144-14-14-w8",
+        "dem_sha256": "4c16264f9e9af8874f6cd8aede780cd8c28cb3255ca64524043729cbc68dc368",
+        "dem_shape": [
+          936,
+          12240
+        ],
+        "fisher_p_vs_bposd4": 3.4e-05,
+        "fisher_p_vs_c33_relay_L32_osd0": 1.0,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 144.565,
+          "bler": 0.0011,
+          "boundary_leak_fallback_shots": 1200,
+          "clusters_32_total": 2220,
+          "clusters_64_total": 92,
+          "cpu_fallback_total_shots": 1204,
+          "cpu_overflow_rate_pct": 2.408,
+          "extractor_or_rank_overflow_shots": 4,
+          "gpu_coset_lse_osd2_solved_shots": 612,
+          "gpu_total_solved_pct": 97.592,
+          "gpu_total_solved_shots": 48796,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 2754.18,
+              "batch_wall_ms": 2820.279,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 10394.21,
+              "n_samples": 64,
+              "p50_us_per_shot": 6134.35,
+              "p99_us_per_shot": 33778.61,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 1834.18,
+              "batch_wall_ms": 469.55,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1223.3,
+              "batch_wall_ms": 78.291,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 55,
+          "relay_bp_L16_conv_pct": 96.368,
+          "relay_bp_L16_conv_shots": 48184,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00084527,
+            0.00143138
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 148.76,
+        "ref_BP_OSD_CS4_errors": 19,
+        "ref_C33_Relay_L32_OSD0_errors": 54,
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3211100,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": true,
+        "syndrome_sha256": "5017eae5ec49b2efd4a4180010881f0b623af0c130706f24680b18384333dfbb"
+      },
+      "Symons-192-20-w8::X": {
+        "basis": "X",
+        "code_id": "Symons-192-20-w8",
+        "dem_sha256": "1743875e21fe4a26228e532e82ba2cf1937862cb66eefb52ff01aca64eec68ec",
+        "dem_shape": [
+          1248,
+          16320
+        ],
+        "fisher_p_vs_bposd4": 0.118442,
+        "fisher_p_vs_c33_relay_L32_osd0": 0.823785,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 248.911,
+          "bler": 0.00022,
+          "boundary_leak_fallback_shots": 1269,
+          "clusters_32_total": 2794,
+          "clusters_64_total": 24,
+          "cpu_fallback_total_shots": 1271,
+          "cpu_overflow_rate_pct": 2.542,
+          "extractor_or_rank_overflow_shots": 2,
+          "gpu_coset_lse_osd2_solved_shots": 840,
+          "gpu_total_solved_pct": 97.458,
+          "gpu_total_solved_shots": 48729,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 4707.61,
+              "batch_wall_ms": 4820.597,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 21804.0,
+              "n_samples": 64,
+              "p50_us_per_shot": 19285.75,
+              "p99_us_per_shot": 62509.83,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 4611.06,
+              "batch_wall_ms": 1180.432,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 3070.24,
+              "batch_wall_ms": 196.495,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 11,
+          "relay_bp_L16_conv_pct": 95.778,
+          "relay_bp_L16_conv_shots": 47889,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00012285,
+            0.00039394
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 256.81,
+        "ref_BP_OSD_CS4_errors": 4,
+        "ref_C33_Relay_L32_OSD0_errors": 9,
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3211310,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": false,
+        "syndrome_sha256": "196074acd0dbfd8f57d9890c2e5adc26d196e3744decb659fd2fbedc129083b1"
+      },
+      "Symons-192-20-w8::Z": {
+        "basis": "Z",
+        "code_id": "Symons-192-20-w8",
+        "dem_sha256": "52e1bcdfe27fef1dde68d05523a92a26eb9e060e6374ea3a1da550a5d43bc87b",
+        "dem_shape": [
+          1248,
+          16320
+        ],
+        "fisher_p_vs_bposd4": 0.089475,
+        "fisher_p_vs_c33_relay_L32_osd0": 1.0,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 255.859,
+          "bler": 0.00046,
+          "boundary_leak_fallback_shots": 1315,
+          "clusters_32_total": 2915,
+          "clusters_64_total": 29,
+          "cpu_fallback_total_shots": 1317,
+          "cpu_overflow_rate_pct": 2.634,
+          "extractor_or_rank_overflow_shots": 2,
+          "gpu_coset_lse_osd2_solved_shots": 859,
+          "gpu_total_solved_pct": 97.366,
+          "gpu_total_solved_shots": 48683,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 5026.34,
+              "batch_wall_ms": 5146.974,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 16929.75,
+              "n_samples": 64,
+              "p50_us_per_shot": 10944.47,
+              "p99_us_per_shot": 57098.27,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 4161.95,
+              "batch_wall_ms": 1065.46,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 2335.62,
+              "batch_wall_ms": 149.48,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 23,
+          "relay_bp_L16_conv_pct": 95.648,
+          "relay_bp_L16_conv_shots": 47824,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            0.00030656,
+            0.0006902
+          ]
+        },
+        "p": 0.002,
+        "point_wall_s": 263.56,
+        "ref_BP_OSD_CS4_errors": 12,
+        "ref_C33_Relay_L32_OSD0_errors": 23,
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3211300,
+        "significantly_better_than_bposd4": false,
+        "significantly_worse_than_bposd4": false,
+        "syndrome_sha256": "1edebe4f16426edab3e9c8cfe76e37e311ed728d1179f285e2aa8a03ac70b942"
+      }
+    },
+    "points_count": 8,
+    "total_shots_verified": 400000,
+    "total_wall_s": 1490.73,
+    "uploaded": false
+  },
+  "part_c_champions_stim_50k": {
+    "QPU": false,
+    "all_clean_256_zero_events": true,
+    "all_zero_syndrome_mismatches": true,
+    "checkpoint_binding": {
+      "binding_digest": "2c1d67c10badc1481026926c92e60428287b4164b8d0a15afabf6838053df662",
+      "input_shas": {
+        "dem_Beta-180-16-w7::X": "14f97263fc8ac342da96082fbd876b64c946bececa86a093589b80b67671fa79",
+        "dem_Beta-180-16-w7::Z": "42fdc065a7f1601d9228f6afd32767dd20e56438e5e8a6865796b6c3438c5519",
+        "dem_F8-196-12-w7::X": "429208fffcf06d3f5cdca5565ad40fd22edf24cf6f50aa00b904f3776ca15b27",
+        "dem_F8-196-12-w7::Z": "227fabfde1e3ad4ef917ad1baa468610ce7c290cb855db9041d570bae10cc9da",
+        "part_b_results_sha256": "efb55d9c2fa973535db2425e7640f850e8c71dd3d861ed47fa473b5878b72437",
+        "part_c_manifest_sha256": "4433c6f7aa6de9b2ebed565c9036ba5a9dbdfc6d14d0ba51e24b674fedfa7df2",
+        "seed_Beta-180-16-w7::X": "8a63388dcd13050d787787794a4cfb8b18035deb0d9519e75f386cf54668deaa",
+        "seed_Beta-180-16-w7::Z": "996c63bc2988686b2bf175124411568ab44651fa814ffcbfc4564f80669072a5",
+        "seed_F8-196-12-w7::X": "ad1b663bd4de580856510a9e9143dea363aee34cc47daa1d8e41b0743845eb93",
+        "seed_F8-196-12-w7::Z": "a4228cbed81b7b6a8f591ae0545f7519a0a06082dad5339bbd7492bec7a5f04c",
+        "syn_Beta-180-16-w7::X": "1a9cd242617fc9949cd4a93b1b19e18f888b09461236b0b68bae8de18a2e7fb3",
+        "syn_Beta-180-16-w7::Z": "cf5cc1f453ed88e716d14fc7ea0e693872f4d5b6d7f499144baf5c782788ea64",
+        "syn_F8-196-12-w7::X": "46c8842a53a3669dec8cadfd5e5ddce8c1212788144e1a97942cc453479f146e",
+        "syn_F8-196-12-w7::Z": "3ddba42f7b11bbfbd6344e677c9af3b48b42d43c6afb325001eee2c08a01811d"
+      },
+      "solver_tag": "w7_d8_sandwich_champions_50k_stim_benchmark",
+      "verifier_sha": "8bf66079a43a8c05b31e8c7fdd6d94619db9c2b6a0b00b5d6ba4f1e9dfcc0fdf"
+    },
+    "clay_proof": 0,
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_telemetry": {
+      "max_gpu_util_pct": 100,
+      "mean_gpu_util_pct": 95.02,
+      "n_samples": 683,
+      "peak_power_w": 316.99,
+      "peak_vram_mib": 1874
+    },
+    "input_shas": {
+      "dem_Beta-180-16-w7::X": "14f97263fc8ac342da96082fbd876b64c946bececa86a093589b80b67671fa79",
+      "dem_Beta-180-16-w7::Z": "42fdc065a7f1601d9228f6afd32767dd20e56438e5e8a6865796b6c3438c5519",
+      "dem_F8-196-12-w7::X": "429208fffcf06d3f5cdca5565ad40fd22edf24cf6f50aa00b904f3776ca15b27",
+      "dem_F8-196-12-w7::Z": "227fabfde1e3ad4ef917ad1baa468610ce7c290cb855db9041d570bae10cc9da",
+      "part_b_results_sha256": "efb55d9c2fa973535db2425e7640f850e8c71dd3d861ed47fa473b5878b72437",
+      "part_c_manifest_sha256": "4433c6f7aa6de9b2ebed565c9036ba5a9dbdfc6d14d0ba51e24b674fedfa7df2",
+      "seed_Beta-180-16-w7::X": "8a63388dcd13050d787787794a4cfb8b18035deb0d9519e75f386cf54668deaa",
+      "seed_Beta-180-16-w7::Z": "996c63bc2988686b2bf175124411568ab44651fa814ffcbfc4564f80669072a5",
+      "seed_F8-196-12-w7::X": "ad1b663bd4de580856510a9e9143dea363aee34cc47daa1d8e41b0743845eb93",
+      "seed_F8-196-12-w7::Z": "a4228cbed81b7b6a8f591ae0545f7519a0a06082dad5339bbd7492bec7a5f04c",
+      "syn_Beta-180-16-w7::X": "1a9cd242617fc9949cd4a93b1b19e18f888b09461236b0b68bae8de18a2e7fb3",
+      "syn_Beta-180-16-w7::Z": "cf5cc1f453ed88e716d14fc7ea0e693872f4d5b6d7f499144baf5c782788ea64",
+      "syn_F8-196-12-w7::X": "46c8842a53a3669dec8cadfd5e5ddce8c1212788144e1a97942cc453479f146e",
+      "syn_F8-196-12-w7::Z": "3ddba42f7b11bbfbd6344e677c9af3b48b42d43c6afb325001eee2c08a01811d"
+    },
+    "milestone": "AJ1.1_Part_C",
+    "points": {
+      "Beta-180-16-w7::X": {
+        "basis": "X",
+        "clean_shots_256_events": 0,
+        "code_id": "Beta-180-16-w7",
+        "comparisons": {
+          "bposd4_vs_ibm_gross_bposd4_fisher_p": 0.387666,
+          "bposd4_vs_symons192_bposd4_fisher_p": 1.0,
+          "champ_bposd4_bler_per_k": 5e-06,
+          "champ_gpu_bler_per_k": 6.25e-06,
+          "gpu_vs_ibm_gross_gpu_fisher_p": 0.000911,
+          "gpu_vs_own_bposd4_fisher_p": 1.0,
+          "gpu_vs_symons192_gpu_fisher_p": 0.210077,
+          "ibm_gross_bposd4_bler_per_k": 1.33333e-05,
+          "ibm_gross_bposd4_errors": 8,
+          "symons192_bposd4_bler_per_k": 4e-06,
+          "symons192_bposd4_errors": 4
+        },
+        "d_circ_ub": 13,
+        "dem_sha256": "14f97263fc8ac342da96082fbd876b64c946bececa86a093589b80b67671fa79",
+        "dem_shape": [
+          1170,
+          13140
+        ],
+        "ell": 30,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 155.003,
+          "bler": 0.0001,
+          "bler_per_logical_qubit": 6.25e-06,
+          "boundary_leak_fallback_shots": 1483,
+          "clusters_32_total": 3616,
+          "clusters_64_total": 10,
+          "cpu_fallback_total_shots": 1483,
+          "cpu_overflow_rate_pct": 2.966,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 1118,
+          "gpu_total_solved_pct": 97.034,
+          "gpu_total_solved_shots": 48517,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 2810.77,
+              "batch_wall_ms": 2878.226,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 14378.92,
+              "n_samples": 64,
+              "p50_us_per_shot": 13427.82,
+              "p99_us_per_shot": 38880.55,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 1880.17,
+              "batch_wall_ms": 481.323,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1444.13,
+              "batch_wall_ms": 92.424,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 5,
+          "relay_bp_L16_conv_pct": 94.798,
+          "relay_bp_L16_conv_shots": 47399,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            4.271e-05,
+            0.00023409
+          ]
+        },
+        "k": 16,
+        "m": 3,
+        "n": 180,
+        "p": 0.002,
+        "point_wall_s": 159.59,
+        "ref_BP_OSD_CS4": {
+          "bler": 8e-05,
+          "bler_per_logical_qubit": 5e-06,
+          "logical_errors": 4,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wall_s": 2223.73,
+          "wilson_ci95": [
+            3.111e-05,
+            0.0002057
+          ]
+        },
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3411110,
+        "syndrome_sha256": "1a9cd242617fc9949cd4a93b1b19e18f888b09461236b0b68bae8de18a2e7fb3"
+      },
+      "Beta-180-16-w7::Z": {
+        "basis": "Z",
+        "clean_shots_256_events": 0,
+        "code_id": "Beta-180-16-w7",
+        "comparisons": {
+          "bposd4_vs_ibm_gross_bposd4_fisher_p": 1.0,
+          "bposd4_vs_symons192_bposd4_fisher_p": 0.143429,
+          "champ_bposd4_bler_per_k": 6.25e-06,
+          "champ_gpu_bler_per_k": 1.125e-05,
+          "gpu_vs_ibm_gross_gpu_fisher_p": 0.061391,
+          "gpu_vs_own_bposd4_fisher_p": 0.423917,
+          "gpu_vs_symons192_gpu_fisher_p": 0.020042,
+          "ibm_gross_bposd4_bler_per_k": 8.3333e-06,
+          "ibm_gross_bposd4_errors": 5,
+          "symons192_bposd4_bler_per_k": 1.2e-05,
+          "symons192_bposd4_errors": 12
+        },
+        "d_circ_ub": 13,
+        "dem_sha256": "42fdc065a7f1601d9228f6afd32767dd20e56438e5e8a6865796b6c3438c5519",
+        "dem_shape": [
+          1170,
+          13140
+        ],
+        "ell": 30,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 155.569,
+          "bler": 0.00018,
+          "bler_per_logical_qubit": 1.125e-05,
+          "boundary_leak_fallback_shots": 1510,
+          "clusters_32_total": 3522,
+          "clusters_64_total": 7,
+          "cpu_fallback_total_shots": 1510,
+          "cpu_overflow_rate_pct": 3.02,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 1125,
+          "gpu_total_solved_pct": 96.98,
+          "gpu_total_solved_shots": 48490,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 3119.16,
+              "batch_wall_ms": 3194.023,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 13006.48,
+              "n_samples": 64,
+              "p50_us_per_shot": 12077.24,
+              "p99_us_per_shot": 40626.26,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 2776.5,
+              "batch_wall_ms": 710.784,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1283.86,
+              "batch_wall_ms": 82.167,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 9,
+          "relay_bp_L16_conv_pct": 94.73,
+          "relay_bp_L16_conv_shots": 47365,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            9.47e-05,
+            0.00034209
+          ]
+        },
+        "k": 16,
+        "m": 3,
+        "n": 180,
+        "p": 0.002,
+        "point_wall_s": 160.56,
+        "ref_BP_OSD_CS4": {
+          "bler": 0.0001,
+          "bler_per_logical_qubit": 6.25e-06,
+          "logical_errors": 5,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wall_s": 2183.65,
+          "wilson_ci95": [
+            4.271e-05,
+            0.00023409
+          ]
+        },
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3411100,
+        "syndrome_sha256": "cf5cc1f453ed88e716d14fc7ea0e693872f4d5b6d7f499144baf5c782788ea64"
+      },
+      "F8-196-12-w7::X": {
+        "basis": "X",
+        "clean_shots_256_events": 0,
+        "code_id": "F8-196-12-w7",
+        "comparisons": {
+          "bposd4_vs_ibm_gross_bposd4_fisher_p": 0.039054,
+          "bposd4_vs_symons192_bposd4_fisher_p": 0.374987,
+          "champ_bposd4_bler_per_k": 1.6667e-06,
+          "champ_gpu_bler_per_k": 5e-06,
+          "gpu_vs_ibm_gross_gpu_fisher_p": 8.8e-05,
+          "gpu_vs_own_bposd4_fisher_p": 0.624992,
+          "gpu_vs_symons192_gpu_fisher_p": 0.057356,
+          "ibm_gross_bposd4_bler_per_k": 1.33333e-05,
+          "ibm_gross_bposd4_errors": 8,
+          "symons192_bposd4_bler_per_k": 4e-06,
+          "symons192_bposd4_errors": 4
+        },
+        "d_circ_ub": 16,
+        "dem_sha256": "429208fffcf06d3f5cdca5565ad40fd22edf24cf6f50aa00b904f3776ca15b27",
+        "dem_shape": [
+          1274,
+          14308
+        ],
+        "ell": 14,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 184.946,
+          "bler": 6e-05,
+          "bler_per_logical_qubit": 5e-06,
+          "boundary_leak_fallback_shots": 1792,
+          "clusters_32_total": 4229,
+          "clusters_64_total": 3,
+          "cpu_fallback_total_shots": 1792,
+          "cpu_overflow_rate_pct": 3.584,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 1259,
+          "gpu_total_solved_pct": 96.416,
+          "gpu_total_solved_shots": 48208,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 3626.06,
+              "batch_wall_ms": 3713.085,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 13059.73,
+              "n_samples": 64,
+              "p50_us_per_shot": 10647.32,
+              "p99_us_per_shot": 41294.1,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 2789.83,
+              "batch_wall_ms": 714.196,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1488.61,
+              "batch_wall_ms": 95.271,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 3,
+          "relay_bp_L16_conv_pct": 93.898,
+          "relay_bp_L16_conv_shots": 46949,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            2.041e-05,
+            0.00017641
+          ]
+        },
+        "k": 12,
+        "m": 7,
+        "n": 196,
+        "p": 0.002,
+        "point_wall_s": 190.5,
+        "ref_BP_OSD_CS4": {
+          "bler": 2e-05,
+          "bler_per_logical_qubit": 1.6667e-06,
+          "logical_errors": 1,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wall_s": 3533.31,
+          "wilson_ci95": [
+            3.53e-06,
+            0.00011329
+          ]
+        },
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3411010,
+        "syndrome_sha256": "46c8842a53a3669dec8cadfd5e5ddce8c1212788144e1a97942cc453479f146e"
+      },
+      "F8-196-12-w7::Z": {
+        "basis": "Z",
+        "clean_shots_256_events": 0,
+        "code_id": "F8-196-12-w7",
+        "comparisons": {
+          "bposd4_vs_ibm_gross_bposd4_fisher_p": 0.062494,
+          "bposd4_vs_symons192_bposd4_fisher_p": 0.000488,
+          "champ_bposd4_bler_per_k": 0.0,
+          "champ_gpu_bler_per_k": 6.6667e-06,
+          "gpu_vs_ibm_gross_gpu_fisher_p": 0.001542,
+          "gpu_vs_own_bposd4_fisher_p": 0.124992,
+          "gpu_vs_symons192_gpu_fisher_p": 0.00031,
+          "ibm_gross_bposd4_bler_per_k": 8.3333e-06,
+          "ibm_gross_bposd4_errors": 5,
+          "symons192_bposd4_bler_per_k": 1.2e-05,
+          "symons192_bposd4_errors": 12
+        },
+        "d_circ_ub": 16,
+        "dem_sha256": "227fabfde1e3ad4ef917ad1baa468610ce7c290cb855db9041d570bae10cc9da",
+        "dem_shape": [
+          1274,
+          14308
+        ],
+        "ell": 14,
+        "gpu_coset_lse": {
+          "batch_50k_wall_s": 179.359,
+          "bler": 8e-05,
+          "bler_per_logical_qubit": 6.6667e-06,
+          "boundary_leak_fallback_shots": 1645,
+          "clusters_32_total": 3802,
+          "clusters_64_total": 6,
+          "cpu_fallback_total_shots": 1645,
+          "cpu_overflow_rate_pct": 3.29,
+          "extractor_or_rank_overflow_shots": 0,
+          "gpu_coset_lse_osd2_solved_shots": 1148,
+          "gpu_total_solved_pct": 96.71,
+          "gpu_total_solved_shots": 48355,
+          "latency_bench": {
+            "batch_1024": {
+              "amortized_us_per_shot": 3478.96,
+              "batch_wall_ms": 3562.451,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_1_single_shot": {
+              "mean_us_per_shot": 15500.28,
+              "n_samples": 64,
+              "p50_us_per_shot": 11974.21,
+              "p99_us_per_shot": 46791.82,
+              "realtime_lt_1ms": false
+            },
+            "batch_256": {
+              "amortized_us_per_shot": 2990.28,
+              "batch_wall_ms": 765.511,
+              "realtime_lt_1ms_amortized": false
+            },
+            "batch_64": {
+              "amortized_us_per_shot": 1808.51,
+              "batch_wall_ms": 115.745,
+              "realtime_lt_1ms_amortized": false
+            }
+          },
+          "logical_errors": 4,
+          "relay_bp_L16_conv_pct": 94.414,
+          "relay_bp_L16_conv_shots": 47207,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wilson_ci95": [
+            3.111e-05,
+            0.0002057
+          ]
+        },
+        "k": 12,
+        "m": 7,
+        "n": 196,
+        "p": 0.002,
+        "point_wall_s": 185.01,
+        "ref_BP_OSD_CS4": {
+          "bler": 0.0,
+          "bler_per_logical_qubit": 0.0,
+          "logical_errors": 0,
+          "shots": 50000,
+          "syndrome_mismatches": 0,
+          "wall_s": 3234.56,
+          "wilson_ci95": [
+            0.0,
+            7.682e-05
+          ]
+        },
+        "rounds": 12,
+        "schedule_depth": 8,
+        "seed": 3411000,
+        "syndrome_sha256": "3ddba42f7b11bbfbd6344e677c9af3b48b42d43c6afb325001eee2c08a01811d"
+      }
+    },
+    "points_count": 4,
+    "total_shots_verified": 200000,
+    "total_wall_s": 696.656,
+    "uploaded": false
+  },
+  "uploaded": false
+}

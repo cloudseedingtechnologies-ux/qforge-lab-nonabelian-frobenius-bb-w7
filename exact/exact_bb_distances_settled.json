@@ -1,0 +1,206 @@
+{
+  "QPU": false,
+  "clay_proof": 0,
+  "method": "Supercharged C++17 Exact Block-Pigeonhole + Corank-Bucket MITM (`c35_exact_bb_prover.cpp`) + y-Pigeonhole (8,8) Settler (`c35_settle_champ1_w16.cpp`) + 4-Set Disjoint Info-Set Coset BZ & Ordered 5+5 MITM (`c35_z7sq_294_exact_d20.cpp`), 4 idle E-cores, 0 GPU, 0 DRAT",
+  "mathematical_correction_to_carbon_p151": "Effective coker_2 filter on e_1 is NOT 2^{corank(M_2)} \u2014 the k/2 shared cokernel vectors in ker(A^T) cap ker(B^T) vanish identically on both blocks, so the exact filter is 2^{corank(M_2) - k/2}. Moreover, for every w=7 (|S_A|=4, |S_B|=3) BB code, 1^T in coker(A) forces wt(e_R) == 0 (mod 2) identically!",
+  "settled_codes": [
+    {
+      "label": "IBM-Gross [[144,12,12]]",
+      "grid": [
+        12,
+        6
+      ],
+      "w": 6,
+      "D": 7,
+      "k": 12,
+      "exact_d_Z": 12,
+      "exact_d_X": 12,
+      "kd2_over_n_exact": 12.0,
+      "corank_A": 12,
+      "corank_B": 12,
+      "eff_filter_eL": 64,
+      "eff_filter_eR": 64,
+      "cpp_wall_s": 0.3199,
+      "python_parity_wall_s": 34.8,
+      "cpp_speedup_vs_python": 108.8,
+      "witness_split": [
+        12,
+        0
+      ],
+      "wit_el": "0x00000000000000000140033000140033",
+      "wit_er": "0x00000000000000000000000000000000",
+      "python_independent_witness_check": "PASS (H_X*v==0, v not in rowspace(H_Z))"
+    },
+    {
+      "label": "F16-180-16 (15,6)",
+      "grid": [
+        15,
+        6
+      ],
+      "w": 7,
+      "D": 8,
+      "k": 16,
+      "exact_d_Z": 12,
+      "exact_d_X": 12,
+      "kd2_over_n_exact": 12.8,
+      "cpp_wall_s": 12.4894,
+      "witness_split": [
+        6,
+        6
+      ],
+      "wit_el": "0x00000000000000200000080400008081",
+      "wit_er": "0x00000000004002000400020000020080"
+    },
+    {
+      "label": "Champion #2 (30,3)",
+      "grid": [
+        30,
+        3
+      ],
+      "w": 7,
+      "D": 8,
+      "k": 16,
+      "exact_d_Z": 13,
+      "exact_d_X": 13,
+      "kd2_over_n_exact": 15.0222,
+      "corank_A": 9,
+      "corank_B": 12,
+      "eff_filter_eL": 16,
+      "eff_filter_eR": 2,
+      "cpp_wall_s": 8.6654,
+      "witness_split": [
+        3,
+        10
+      ],
+      "wit_el": "0x00000000000000000000010400000001",
+      "wit_er": "0x00000000004000140200104021100800",
+      "python_independent_witness_check": "PASS (H_X*v==0, v not in rowspace(H_Z))"
+    },
+    {
+      "label": "Champion #1 F8-196 (14,7)",
+      "grid": [
+        14,
+        7
+      ],
+      "w": 7,
+      "D": 8,
+      "k": 12,
+      "exact_d_Z": 17,
+      "exact_d_X": 17,
+      "kd2_over_n_exact": 17.6939,
+      "corank_A": 8,
+      "corank_B": 6,
+      "eff_filter_eL": 1,
+      "eff_filter_eR": 4,
+      "stage1_d_ge_16": {
+        "max_wt_check": 15,
+        "pairs_checked": 1088531666,
+        "wt_pruned": 231661093,
+        "wall_s": 21.1267,
+        "nontrivial_logicals_le_15": 0
+      },
+      "stage2_w16_exact_exclusion": {
+        "method": "y-Pigeonhole Theorem on Z_14 x Z_7 (8 > 7 forces shared y, dx in 1..7, 7 x C(96,6) = 6,489,338,128 exact combinations)",
+        "pairs_checked": 6489338128,
+        "wt_pruned": 4159286571,
+        "prune_pct": 64.09,
+        "wall_s": 46.1094,
+        "nontrivial_logicals_eq_16": 0
+      },
+      "stage3_positive_nonvacuity_test": {
+        "threshold_raised_to_w2_le_10_dx1": true,
+        "caught_real_w18_logical_in_s": 4.9008,
+        "wit18_el": "0x00000000000100800000221000040081",
+        "wit18_er": "0x00000002001080a00200001004020200",
+        "python_independent_check": "PASS (wt=18=8+10, H_X*v==0, nontriv=True)"
+      },
+      "stage4_exact_w17_upper_bound_witness": {
+        "wt": 17,
+        "split": [
+          11,
+          6
+        ],
+        "wit17_el": "0x00000000120100820150004000210000",
+        "wit17_er": "0x00000000000100840000000010000012",
+        "python_independent_check": "PASS (wt=17=11+6, H_X*v==0, nontriv=True)"
+      },
+      "total_certification_wall_s": 67.2361
+    },
+    {
+      "label": "Symons-192-20-w8 [[192,20,16]] (Independent Re-Certification vs Neon 66 GB DRAT!)",
+      "grid": [
+        24,
+        4
+      ],
+      "w": 8,
+      "D": 8,
+      "k": 20,
+      "exact_d_Z": 16,
+      "exact_d_X": 16,
+      "kd2_over_n_exact": 26.6667,
+      "corank_A": 16,
+      "corank_B": 16,
+      "eff_filter_eL": 64,
+      "eff_filter_eR": 64,
+      "dissection": "d_lo=4 (K_lo=16, K_hi=4096), INV_MASK=(35/96 on A, 31/96 on B), 99.0264% K_hi prune!",
+      "stage1_d_ge_16_wall_s": 5.6067,
+      "stage2_w16_witness_wall_s": 0.0046,
+      "witness_split": [
+        2,
+        14
+      ],
+      "wit_el": "0x00000000000000000004000000000001",
+      "wit_er": "0x000000004208000020c2180200008038",
+      "python_independent_witness_check": "PASS (wt=16, H_X*v==0: True, nontriv: True)",
+      "speedup_vs_28core_66GB_DRAT": ">1900x faster on 4 idle E-cores with 0 bytes DRAT!"
+    },
+    {
+      "label": "Z7sq_k18_antiAlign_#1 [[294,18,20]] (FIRST n=294 Non-Abelian Frobenius Code Settled to EXACT d=20!)",
+      "group": "(Z_7 x Z_7) |x_2 Z_3 (M=147, |H_aut|=49)",
+      "sa": [
+        0,
+        142,
+        90,
+        20
+      ],
+      "sb": [
+        0,
+        1,
+        7
+      ],
+      "w": 7,
+      "D": 8,
+      "k": 18,
+      "exact_d_Z": 20,
+      "exact_d_X": 20,
+      "kd2_over_n_exact": 24.4898,
+      "corank_A": 37,
+      "corank_B": 36,
+      "exact_min_wt_ker_LA": 21,
+      "exact_min_wt_ker_RB": 24,
+      "method_details": "4-set [37,37,37,36] Disjoint Info-Set Coset BZ (2-shift rank-36 block, 2,186 XORs/survivor) + Ordered 5+5 MITM (i4 < i5, 24-bit CSR buckets, 28-bit coker(L(A)) key) + |H_aut|=49 orbit anchor",
+      "stage1_dZ_ge_20_wall_s": 11.167,
+      "stage2_dX_ge_20_wall_s": 11.316,
+      "total_certification_wall_s": 22.483,
+      "branchA_checked_per_sector": 13727528755,
+      "branchA_coker_pass_per_sector": 27012573,
+      "branchB_survivors_per_sector": {
+        "w6": 65,
+        "w8": 4122,
+        "w10": 609258
+      },
+      "positive_nonvacuity_Wmax20": "PASS (WITNESS_FOUND: d_Z=20 d_X=20 caught on both sectors in <6s!)",
+      "wit_Z_split": [
+        6,
+        14
+      ],
+      "wit_Z_hex": "0x470800000308104100000081800000000000040000000000400020000008002001000",
+      "wit_X_split": [
+        12,
+        8
+      ],
+      "wit_X_hex": "0x8800000200004000000800000020200000200910408000000018000000000040820001040",
+      "python_independent_witness_check": "PASS (d_Z=20 [6,14] & d_X=20 [12,8], H*v==0: True, nontriv: True)"
+    }
+  ]
+}
