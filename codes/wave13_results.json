@@ -1,0 +1,164 @@
+{
+  "QPU": false,
+  "clay_proof": 0,
+  "part_a_z7sq_k24": {
+    "constructed_g6_total": 0,
+    "screened": 0,
+    "connected": 0,
+    "maschke_asym": 0,
+    "proof12_bad": 0,
+    "k_hist": {},
+    "d_data_3k_hist": {},
+    "d_data_ge_16_count": 0,
+    "torture_150k": [],
+    "wall_s": 0.0
+  },
+  "part_b_z7sq_k18_anti_align": {
+    "harvested_d20_codes": 4,
+    "passed_4k_xfirst_ge19": 4,
+    "torture_150k": [
+      {
+        "label": "Z7sq_k18_antiAlign_#1",
+        "n": 294,
+        "k": 18,
+        "H_aut": 49,
+        "data_50k": [
+          20,
+          20
+        ],
+        "hook_200k": [
+          20,
+          19
+        ],
+        "d_circ_200k_ub": 19,
+        "kd_circ2_over_n_200k_ub": 22.102,
+        "ao": [
+          0,
+          142,
+          90,
+          20
+        ],
+        "bx": [
+          7,
+          0,
+          1
+        ],
+        "bz": [
+          0,
+          1,
+          7
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 3381,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 3381,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 40.5
+      },
+      {
+        "label": "Z7sq_k18_antiAlign_#2",
+        "n": 294,
+        "k": 18,
+        "H_aut": 49,
+        "data_50k": [
+          20,
+          20
+        ],
+        "hook_200k": [
+          16,
+          20
+        ],
+        "d_circ_200k_ub": 16,
+        "kd_circ2_over_n_200k_ub": 15.6735,
+        "ao": [
+          61,
+          44,
+          0,
+          104
+        ],
+        "bx": [
+          0,
+          7,
+          1
+        ],
+        "bz": [
+          0,
+          1,
+          7
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 3381,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 3381,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 39.16
+      },
+      {
+        "label": "Z7sq_k18_antiAlign_#3",
+        "n": 294,
+        "k": 18,
+        "H_aut": 49,
+        "data_50k": [
+          20,
+          20
+        ],
+        "hook_200k": [
+          19,
+          16
+        ],
+        "d_circ_200k_ub": 16,
+        "kd_circ2_over_n_200k_ub": 15.6735,
+        "ao": [
+          0,
+          128,
+          78,
+          22
+        ],
+        "bx": [
+          0,
+          1,
+          7
+        ],
+        "bz": [
+          7,
+          0,
+          1
+        ],
+        "stim_12r": {
+          "Z": {
+            "rounds": 12,
+            "detectors": 3381,
+            "noiseless_bad_of_256": 0
+          },
+          "X": {
+            "rounds": 12,
+            "detectors": 3381,
+            "noiseless_bad_of_256": 0
+          }
+        },
+        "wall_s": 38.28
+      }
+    ],
+    "wall_s": 215.33
+  },
+  "part_c_ast_audit": {
+    "py_files_scanned": 18,
+    "bare_asserts": 0,
+    "status": "PASS"
+  },
+  "total_wall_s": 215.57
+}
